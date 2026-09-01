@@ -8,7 +8,7 @@ I'm CTO (Field) at Gravitee, advising C-suites on AI strategy and agent governan
 ## What I Do
 - Design agent identity and authorisation patterns: SPIFFE workload identity, AuthZEN, short-lived token exchange, fine-grained authz over MCP tool calls.
 - Architect LLM proxy setups: model routing, failover, guardrails, semantic caching.
-- Build migration tooling that converts MuleSoft and Apigee estates to Gravitee.
+- Build migration tooling that converts MuleSoft and Apigee estates to Gravitee, diffing every MuleSoft transform against Anypoint's own CLI. The Apigee equivalent is still being built.
 - Write Claude Code skills that answer from checked sources, not model memory.
 
 ## What I Am Working On
@@ -22,11 +22,6 @@ I'm CTO (Field) at Gravitee, advising C-suites on AI strategy and agent governan
 - AI Engineer World's Fair, San Francisco, Jul 2026: AI agent governance via the API gateway.
 - apidays New York, May 2026: "Take control of the Agent Explosion", plus a workshop on the agentic data plane.
 - Full list, talk topics and bios at [The Interconnect](https://interconnect.prodger.cc/speaking/).
-
-## Why Follow My Work?
-- Verification over assertion: MuleSoft migration transforms get diffed against Anypoint's own CLI. The Apigee equivalent is still being built.
-- Nine years on the customer side of a data and AI platform before joining a vendor to sell one.
-- Four consecutive years of national recognition at the British Data Awards.
 
 ## Let's Collaborate
 Happy to talk agent governance, MCP, or what actually breaks when you migrate off MuleSoft or Apigee. Find me at [The Interconnect](https://interconnect.prodger.cc) or [LinkedIn](https://linkedin.com/in/drsamprodger).
