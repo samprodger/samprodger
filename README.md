@@ -13,16 +13,16 @@ Before Gravitee I ran data, integration and AI at the RNLI. PhD in coastal scien
 
 ## Writing
 
-- [An agent is not a user](https://interconnect.prodger.cc/an-agent-is-not-a-user/)
-- [Autonomy needs a choke point](https://interconnect.prodger.cc/autonomy-needs-a-choke-point/)
-- [The other half of the boundary](https://interconnect.prodger.cc/the-other-half-of-the-boundary/)
+- [An agent is not a user](https://blog.prodger.cc/an-agent-is-not-a-user/)
+- [Autonomy needs a choke point](https://blog.prodger.cc/autonomy-needs-a-choke-point/)
+- [The other half of the boundary](https://blog.prodger.cc/the-other-half-of-the-boundary/)
 
 ## Speaking, 2026
 
-apidays Munich and New York, AI Engineer World's Fair and the Gravitee AI Roadshow. Bio and talk topics are on [The Interconnect](https://interconnect.prodger.cc/speaking/).
+apidays Munich and New York, AI Engineer World's Fair and the Gravitee AI Roadshow. Bio and talk topics are on [Prodger’s Post](https://blog.prodger.cc/speaking/).
 
 ## Find me
 
-[prodger.cc](https://prodger.cc/) · [The Interconnect](https://interconnect.prodger.cc/) · [Prodger Labs](https://github.com/Prodger-Labs) · [LinkedIn](https://www.linkedin.com/in/drsamprodger)
+[prodger.cc](https://prodger.cc/) · [Prodger’s Post](https://blog.prodger.cc/) · [Prodger Labs](https://github.com/Prodger-Labs) · [LinkedIn](https://www.linkedin.com/in/drsamprodger)
 
 I'm employed by Gravitee. Views here are mine.
